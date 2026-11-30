@@ -175,7 +175,7 @@
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <i>Thanks for stopping by 💜</i>
+  <i>Thanks for stopping by</i>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:06B6D4&height=120&section=footer" width="100%" alt="">
