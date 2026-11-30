@@ -149,7 +149,7 @@
     <img src="Badges/instagram.svg" height="62" alt="Instagram">
   </a>
 
-  <a href="https://www.linkedin.com/in/zaque-a-52262341-b">
+  <a href="https://www.linkedin.com/in/zaque-a-52262341b">
     <img src="Badges/linkedin.svg" height="62" alt="LinkedIn">
   </a>
 </div>
