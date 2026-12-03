@@ -118,7 +118,7 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="180" alt="Zaque's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=zaquea&show_icons=true&hide_border=true&border_radius=16&include_all_commits=true&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B">
+  <img height="180" alt="Zaque's GitHub Stats" src="https://github-readme-stats-nine-inky-62.vercel.app/api?username=zaquea&show_icons=true&hide_border=true&border_radius=16&include_all_commits=true&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B">
   <img height="180" alt="Zaque's GitHub Streak" src="https://streak-stats.demolab.com?user=zaquea&hide_border=true&border_radius=16&background=45,0F172A,1E1B4B&ring=A78BFA&fire=38BDF8&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=94A3B8">
 </p>
 
