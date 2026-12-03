@@ -31,15 +31,15 @@
 <table align="center">
   <tr>
     <td width="33%" valign="top" align="center">
-      <h3>🎨 Frontend</h3>
+      <h3>Frontend</h3>
       I like interfaces that look clean and just work. My tools: HTML, CSS, JavaScript, TypeScript, Vue.js and Ionic.
     </td>
     <td width="33%" valign="top" align="center">
-      <h3>☁️ Cloud Security</h3>
+      <h3>Cloud Security</h3>
       My main focus. I work with Google Cloud and care about getting security right, not just getting things running.
     </td>
     <td width="33%" valign="top" align="center">
-      <h3>🐧 Linux</h3>
+      <h3>Linux</h3>
       Where I feel most at home. I manage and harden Linux systems, and I contribute to open source projects.
     </td>
   </tr>
@@ -50,9 +50,9 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:2563EB,100:06B6D4&height=2" width="100%" alt="">
 
 <!-- ===================== TECH STACK ===================== -->
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
-<h3 align="center">☁️ Infrastructure &amp; Tooling</h3>
+<h3 align="center">Infrastructure &amp; Tooling</h3>
 
 <table align="center">
   <tr>
@@ -79,7 +79,7 @@
   </tr>
 </table>
 
-<h3 align="center">🎨 Frontend</h3>
+<h3 align="center">Frontend</h3>
 
 <table align="center">
   <tr>
@@ -115,7 +115,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:2563EB,100:06B6D4&height=2" width="100%" alt="">
 
 <!-- ===================== GITHUB STATS ===================== -->
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">GitHub Stats</h2>
 
 <p align="center">
   <img height="180" alt="Zaque's GitHub Stats" src="https://github-readme-stats-nine-inky-62.vercel.app/api?username=zaquea&show_icons=true&hide_border=true&border_radius=16&include_all_commits=true&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B">
@@ -129,7 +129,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:2563EB,100:06B6D4&height=2" width="100%" alt="">
 
 <!-- ===================== CONTACTS ===================== -->
-<h2 align="center">📬 Let's Connect</h2>
+<h2 align="center">Let's Connect</h2>
 
 <div align="center">
   <!-- TODO: add your email after "mailto:" and your real profile URLs -->
@@ -159,7 +159,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:2563EB,100:06B6D4&height=2" width="100%" alt="">
 
 <!-- ===================== INTERESTS ===================== -->
-<h2 align="center">💜 Interests</h2>
+<h2 align="center">Interests</h2>
 
 <p align="center">
   🐧 <b>Linux</b> &nbsp;•&nbsp;
