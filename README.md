@@ -17,7 +17,7 @@
 <br>
 
 <!-- ===================== ABOUT ===================== -->
-<h2 align="center">👋 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <p align="center">
   Hey! I'm Zaque, a <b>Web Developer</b> and <b>Linux System Administrator</b> from Brazil.<br>
