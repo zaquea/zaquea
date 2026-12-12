@@ -2,7 +2,7 @@
   <a href="README.pt-BR.md"><img src="assets/lang-pt.svg" height="32" alt="Ler em português (BR)"></a>
 </p>
 
-<img src="assets/banner.svg" width="100%" alt="Terminal window: whoami prints Zaque. cat focus prints: Cloud security on AWS. Linux underneath.">
+<img src="assets/banner.svg" width="100%" alt="Terminal window in a daytime sky: whoami prints Zaque. cat focus prints: Cloud security on AWS. Linux underneath.">
 
 I'm a web developer and Linux sysadmin from Brazil.
 
@@ -15,6 +15,8 @@ Away from the keyboard I play the violin, listen to a lot of classical music and
 - **Learning:** DevOps, with Kubernetes, Terraform and Python
 - **Building:** a Bash scripting project
 - **Daily driver:** Fedora
+
+<img src="assets/sky-divider.svg" width="100%" alt="">
 
 ## Projects
 
@@ -66,6 +68,8 @@ Away from the keyboard I play the violin, listen to a lot of classical music and
   </tr>
 </table>
 
+<img src="assets/sky-divider.svg" width="100%" alt="">
+
 ## Activity
 
 <picture>
@@ -79,9 +83,10 @@ Away from the keyboard I play the violin, listen to a lot of classical music and
   <img height="170" alt="GitHub stats" src="https://github-readme-stats-nine-inky-62.vercel.app/api?username=zaquea&show_icons=true&hide_border=true&hide_rank=true&hide=prs,issues&include_all_commits=true&border_radius=16&custom_title=GitHub%20stats&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B">
 </p>
 
+<img src="assets/sky-divider.svg" width="100%" alt="">
+
 ## Contact
 
-<!-- ✏️ Adicione seus links reais depois de "mailto:" e nas URLs abaixo. Faça o mesmo no README.pt-BR.md. -->
 <a href="mailto:contact.zaque@proton.me"><img src="Badges/email.svg" height="62" alt="Email"></a>
 <a href="https://gitlab.com/zaquea"><img src="Badges/gitlab.svg" height="62" alt="GitLab"></a>
 <a href="https://x.com/zaquedev"><img src="Badges/twitter.svg" height="62" alt="X"></a>
