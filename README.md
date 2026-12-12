@@ -20,30 +20,12 @@ Away from the keyboard I play the violin, listen to a lot of classical music and
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/zaquea/server_status">
-        <img width="100%" src="https://github-readme-stats-nine-inky-62.vercel.app/api/pin/?username=zaquea&repo=server_status&hide_border=true&border_radius=16&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B" alt="server_status: Linux server status report project">
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/zaquea/portfolio">
-        <img width="100%" src="https://github-readme-stats-nine-inky-62.vercel.app/api/pin/?username=zaquea&repo=portfolio&hide_border=true&border_radius=16&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B" alt="portfolio: responsive personal portfolio built with Vue">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/zaquea/ceu-de-hoje">
-        <img width="100%" src="https://github-readme-stats-nine-inky-62.vercel.app/api/pin/?username=zaquea&repo=ceu-de-hoje&hide_border=true&border_radius=16&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B" alt="ceu-de-hoje: weather lookup web app using the OpenWeatherMap API">
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/zaquea?tab=repositories">All repositories</a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/zaquea/server_status"><img width="49%" src="https://github-readme-stats-nine-inky-62.vercel.app/api/pin/?username=zaquea&repo=server_status&description_lines_count=3&border_color=C6DDF3&border_radius=16&bg_color=EAF4FE&title_color=2C7BE0&icon_color=2C7BE0&text_color=0F172A" alt="server_status: Linux server status report project"></a>
+  <a href="https://github.com/zaquea/portfolio"><img width="49%" src="https://github-readme-stats-nine-inky-62.vercel.app/api/pin/?username=zaquea&repo=portfolio&description_lines_count=3&border_color=C6DDF3&border_radius=16&bg_color=EAF4FE&title_color=2C7BE0&icon_color=2C7BE0&text_color=0F172A" alt="portfolio: responsive personal portfolio built with Vue"></a>
+  <a href="https://github.com/zaquea/ceu-de-hoje"><img width="49%" src="https://github-readme-stats-nine-inky-62.vercel.app/api/pin/?username=zaquea&repo=ceu-de-hoje&description_lines_count=3&border_color=C6DDF3&border_radius=16&bg_color=EAF4FE&title_color=2C7BE0&icon_color=2C7BE0&text_color=0F172A" alt="ceu-de-hoje: weather lookup web app using the OpenWeatherMap API"></a>
+  <a href="https://github.com/zaquea?tab=repositories"><img width="49%" src="assets/all-repos.svg" alt="All repositories"></a>
+</p>
 
 ## Stack
 
@@ -79,8 +61,8 @@ Away from the keyboard I play the violin, listen to a lot of classical music and
 </picture>
 
 <p>
-  <a href="https://github.com/zaquea?tab=repositories"><img height="170" alt="Most used languages" src="https://github-readme-stats-nine-inky-62.vercel.app/api/top-langs/?username=zaquea&layout=compact&langs_count=8&hide_border=true&border_radius=16&custom_title=Most%20used%20languages&title_color=A78BFA&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B"></a>
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats-nine-inky-62.vercel.app/api?username=zaquea&show_icons=true&hide_border=true&hide_rank=true&hide=prs,issues&include_all_commits=true&border_radius=16&custom_title=GitHub%20stats&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B">
+  <a href="https://github.com/zaquea?tab=repositories"><img width="49%" src="https://github-readme-stats-nine-inky-62.vercel.app/api/top-langs/?username=zaquea&layout=compact&langs_count=6&card_width=400&custom_title=Most%20used%20languages&border_color=C6DDF3&border_radius=16&bg_color=EAF4FE&title_color=2C7BE0&icon_color=2C7BE0&text_color=0F172A" alt="Most used languages"></a>
+  <img width="49%" src="https://github-readme-stats-nine-inky-62.vercel.app/api/?username=zaquea&show_icons=true&hide_rank=true&hide=prs,issues&include_all_commits=true&card_width=400&line_height=30&custom_title=GitHub%20stats&border_color=C6DDF3&border_radius=16&bg_color=EAF4FE&title_color=2C7BE0&icon_color=2C7BE0&text_color=0F172A" alt="GitHub stats">
 </p>
 
 <img src="assets/sky-divider.svg" width="100%" alt="">
