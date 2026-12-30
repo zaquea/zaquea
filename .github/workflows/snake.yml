@@ -1,5 +1,10 @@
 name: Generate snake animation
 
+# Prevent concurrent deployments to the same output branch.
+concurrency:
+  group: snake-output
+  cancel-in-progress: false
+
 on:
   # every 24 hours
   schedule:
